@@ -272,5 +272,21 @@
   "buffer": true,
   "pred": 5,
   "style": "R"
+ },
+ {
+  "at": "2026-11-30T11:00:00+01:00",
+  "file": "v/rings_molniya.mp4",
+  "title": "Недогонполя и молния",
+  "buffer": true,
+  "pred": 6,
+  "style": "R"
+ },
+ {
+  "at": "2026-11-30T16:00:00+01:00",
+  "file": "v/rings_koshka.mp4",
+  "title": "Кошка в куртке на картах",
+  "buffer": true,
+  "pred": 5,
+  "style": "R3"
  }
 ]
