@@ -288,5 +288,14 @@
   "buffer": true,
   "pred": 5,
   "style": "R3"
+ },
+ {
+  "at": "2026-12-01T18:00:00+01:00",
+  "file": "v/rings_lucia_tekstura.mp4",
+  "title": "Братишкин: Люсия застряла в текстурах",
+  "buffer": true,
+  "pred": 6.5,
+  "style": "R3",
+  "exp": "caption-question"
  }
 ]
